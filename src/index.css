@@ -1,0 +1,268 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Vazirmatn", system-ui, -apple-system, sans-serif;
+  --color-navy: #082972;
+  --color-navy-deep: #051845;
+  --color-navy-mid: #0c358f;
+  --color-gold: #f6b022;
+  --color-gold-soft: #fff5db;
+  --color-gold-deep: #d98f06;
+  --color-coral: #ea5449;
+  --color-coral-soft: #fff0ee;
+  --color-coral-deep: #c93c32;
+  --color-teal: #1fb4b0;
+  --color-teal-soft: #eaf9f8;
+  --color-teal-deep: #0f827f;
+  --color-canvas: #f8f9fc;
+  --color-line: #e4e9f2;
+  --color-ink: #0f1e42;
+  --color-ink-muted: #4b5878;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    direction: rtl;
+    scroll-behavior: smooth;
+    font-feature-settings: "ss01";
+    background-color: #f8f9fc;
+    color: #0f1e42;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #f8f9fc;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    font-family: inherit;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.balance-text {
+  text-wrap: balance;
+}
+
+/* Signature storybook surface & studio lighting utilities */
+.hero-storybook-bg {
+  background:
+    radial-gradient(52% 52% at 14% 22%, rgba(31, 180, 176, 0.30), transparent 68%),
+    radial-gradient(48% 48% at 86% 16%, rgba(246, 176, 34, 0.28), transparent 66%),
+    radial-gradient(42% 45% at 72% 84%, rgba(234, 84, 73, 0.22), transparent 68%),
+    radial-gradient(60% 45% at 48% 52%, rgba(21, 79, 196, 0.35), transparent 72%),
+    linear-gradient(158deg, #041336 0%, #072262 46%, #0d3a96 100%);
+}
+
+.theater-bg {
+  background:
+    radial-gradient(46% 52% at 78% 22%, rgba(246, 176, 34, 0.20), transparent 68%),
+    radial-gradient(48% 52% at 18% 82%, rgba(31, 180, 176, 0.22), transparent 68%),
+    radial-gradient(36% 42% at 50% 48%, rgba(234, 84, 73, 0.10), transparent 70%),
+    linear-gradient(180deg, #04143a 0%, #08235f 52%, #051742 100%);
+}
+
+.art-stage-glow {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(246, 176, 34, 0.32) 0%,
+    rgba(31, 180, 176, 0.18) 42%,
+    rgba(234, 84, 73, 0.12) 66%,
+    transparent 80%
+  );
+  filter: blur(44px);
+}
+
+.cinema-frame-glow {
+  box-shadow:
+    0 32px 72px -24px rgba(0, 0, 0, 0.72),
+    0 0 0 1px rgba(255, 255, 255, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.24);
+}
+
+.bundle-aura {
+  background: radial-gradient(
+    ellipse at 80% 30%,
+    rgba(246, 176, 34, 0.18) 0%,
+    rgba(234, 84, 73, 0.11) 42%,
+    rgba(31, 180, 176, 0.08) 68%,
+    transparent 82%
+  );
+  filter: blur(36px);
+}
+
+.studio-card {
+  background: #ffffff;
+  border: 1px solid #e4e9f2;
+  box-shadow:
+    0 12px 34px -20px rgba(8, 41, 114, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  transition: transform 280ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 280ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 280ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.studio-card:hover {
+  transform: translateY(-5px);
+  border-color: #c3d0e9;
+  box-shadow:
+    0 26px 52px -24px rgba(8, 41, 114, 0.28),
+    0 0 0 1px rgba(8, 41, 114, 0.04);
+}
+
+.glass-frame {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow:
+    0 24px 54px -24px rgba(0, 0, 0, 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(12px);
+  transition: transform 280ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 280ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 280ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-frame:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 30px 64px -24px rgba(0, 0, 0, 0.7),
+    inset 0 1px 0 rgba(255, 255, 255, 0.26);
+}
+
+.studio-cta-coral {
+  background: linear-gradient(135deg, #ff7062 0%, #e6463a 100%);
+  box-shadow:
+    0 12px 28px -10px rgba(234, 84, 73, 0.68),
+    inset 0 1px 0 rgba(255, 255, 255, 0.32);
+  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    filter 200ms ease;
+}
+
+.studio-cta-coral:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+  box-shadow:
+    0 16px 34px -10px rgba(234, 84, 73, 0.8),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+.studio-cta-gold {
+  background: linear-gradient(135deg, #ffd166 0%, #f5a60a 100%);
+  box-shadow:
+    0 14px 32px -12px rgba(246, 176, 34, 0.72),
+    inset 0 1px 0 rgba(255, 255, 255, 0.55);
+  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    filter 200ms ease;
+}
+
+.studio-cta-gold:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.04);
+  box-shadow:
+    0 18px 38px -12px rgba(246, 176, 34, 0.88),
+    inset 0 1px 0 rgba(255, 255, 255, 0.65);
+}
+
+.play-halo {
+  box-shadow:
+    0 14px 34px rgba(0, 0, 0, 0.4),
+    0 0 0 8px rgba(255, 255, 255, 0.22),
+    0 0 36px rgba(246, 176, 34, 0.32);
+}
+
+/* Soft storybook star & subtle Persian dot pattern */
+.subtle-paper-grid {
+  background-image: radial-gradient(rgba(8, 41, 114, 0.055) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+@keyframes gentle-float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes aura-drift {
+  0%, 100% {
+    transform: scale(1) translate3d(0, 0, 0);
+    opacity: 0.78;
+  }
+  50% {
+    transform: scale(1.06) translate3d(-10px, 6px, 0);
+    opacity: 1;
+  }
+}
+
+@keyframes soft-twinkle {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(0.92);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.1);
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0px);
+  }
+}
+
+.animate-gentle-float {
+  animation: gentle-float 6s ease-in-out infinite;
+}
+
+.animate-aura-drift {
+  animation: aura-drift 10s ease-in-out infinite;
+}
+
+.animate-twinkle {
+  animation: soft-twinkle 4.2s ease-in-out infinite;
+}
+
+.animate-twinkle-delayed {
+  animation: soft-twinkle 5.4s ease-in-out 1.6s infinite;
+}
+
+.animate-fade-up {
+  animation: fade-up 0.38s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-gentle-float,
+  .animate-aura-drift,
+  .animate-twinkle,
+  .animate-twinkle-delayed,
+  .animate-fade-up {
+    animation: none !important;
+  }
+  .studio-card:hover,
+  .glass-frame:hover,
+  .studio-cta-coral:hover,
+  .studio-cta-gold:hover {
+    transform: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}

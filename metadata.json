@@ -1,0 +1,6 @@
+{
+  "name": "قهرمانک — GHAHREMANAK",
+  "description": "استودیوی ایرانی تولید داستان‌ها، کتابچه‌های PDF تصویری و انیمیشن‌های اختصاصی کودکانه. داستان تو، قهرمانی تو!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
